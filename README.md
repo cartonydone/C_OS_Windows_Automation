@@ -1,162 +1,85 @@
-![C_OS_Windows_Automation](https://socialify.git.ci/walidbosso/C_OS_Windows_Automation/image?description=1&font=Source%20Code%20Pro&forks=1&issues=1&language=1&name=1&owner=1&pattern=Formal%20Invitation&pulls=1&stargazers=1&theme=Auto)
 
 <p align="center">
-<a href="https://github.com/walidbosso/C_OS_Windows_Automation">
-<img src="https://raw.githubusercontent.com/khoa083/khoa/main/Khoa_ne/img/Rainbow.gif" width="60%"/> </a>
+<img src="https://raw.githubusercontent.com/khoa083/khoa/main/Khoa_ne/img/Rainbow.gif" width="60%"/>
 </p>
+
 <div align="center">
-  
-  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=walidbosso&data=followers,repositories,stars,commits&theme=nautilus)](https://github.com/walidbosso/C_OS_Windows_Automation)
 
-  <p align="center">
-<a href="https://github.com/walidbosso/C_OS_Windows_Automation">
-<img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fwalidbosso%2FC_OS_Windows_Automation&label=Project%20views&countColor=%23263759&style=flat-square&labelStyle=none" /></a>
+<p align="center">
+<img src="https://api.visitorbadge.io/api/visitors?path=walidbosso/C_OS_Windows_Automation&label=Project%20views&countColor=%23263759&style=flat-square&labelStyle=none"/>
 </p>
 
-<a href="https://github.com/walidbosso/C_OS_Windows_Automation">
-  <img src="https://raw.githubusercontent.com/khoa083/khoa/main/Khoa_ne/img/Rainbow.gif" width="60%"/>
-  <a/>
-</a>
-
+<img src="https://raw.githubusercontent.com/khoa083/khoa/main/Khoa_ne/img/Rainbow.gif" width="60%"/>
 
 <br/>
 
-# OS System Automation and Manipulation using C Programming
+# OS System Automation & Manipulation using C
 
 </div>
 
+## Overview
 
-This project is a collection of C codes designed to simplify various tasks when dealing with the operating system. The functionalities include taking one-click screenshots, manipulating your own hotspot, creating shortcuts, and more.
+This project is a **low-level Windows system automation toolkit** built using **C programming**.  
+It focuses on automating and manipulating core operating system functionalities such as screenshots, hotspot control, shortcuts creation, volume control, and system-level commands — all with minimal user interaction.
+
+## Core Capabilities
+
+- **One-click Screenshots**
+- **Windows Hotspot Control**
+- **Shortcut Creation & Management**
+- **Volume & Device Control**
+- **System Information Access**
+- **Command-line Based OS Automation**
+- **Windows 8.1 System Manipulation**
 
 ## Topics Covered
 
 - C Programming
-- Screenshots
-- System Control
-- Hotspot Manipulation
-- Shortcuts
-- Windows 8.1 Automation
-- Command Line Operations
-- Device Management
-- Volume Control
-- System Information
+- Operating Systems
+- Windows Automation
+- System Calls
+- Command Line Utilities
+- Device & Resource Management
 
-## Instructions
+## Project Structure
 
-1. **Environment Setup:**
-   - Add `nircmd.exe` to the PATH environment variable to run files in the `Screenshot`, `Shortcuts`, and `Manipulation` folders.
-   - Run `Hotspot.exe` in Administrator mode for hotspot functionality.
+- **Screenshot/** – One-click screenshot automation tools.
+- **Shortcuts/** – Programs to create and manage Windows shortcuts.
+- **Manipulation/** – System control utilities (volume, hotspot, etc.).
 
-2. **Shortcut Creation:**
-   - Consider creating links to the `.exe` files you are interested in.
-   - Add an icon using Right-Click -> Properties.
-   - Pin the shortcut to the Task Bar for easy access.
+## Setup & Usage
 
-3. **Have Fun!**
-   - Explore the various functionalities and customize them to suit your needs.
+### Environment Setup
+- Add `nircmd.exe` to your **PATH** environment variable  
+  (required for Screenshot, Shortcuts, and Manipulation modules).
+- Run `Hotspot.exe` **as Administrator** for hotspot functionality.
+
+### Recommended Usage
+- Create shortcuts to frequently used `.exe` files.
+- Assign custom icons via **Right-Click → Properties**.
+- Pin tools to the **Taskbar** for quick access.
 
 ## Dependencies
 
-- `nircmd.exe` for additional system control features.
-
-## Files and Folders
-
-- **Screenshot:** Contains code for taking one-click screenshots.
-- **Shortcuts:** Includes code for creating shortcuts.
-- **Manipulation:** Holds code for various system manipulations.
-
+- **nircmd.exe** – Extended Windows system command utility.
 
 ## License
 
-This project is licensed under the Apache-2.0 License - see the [LICENSE](LICENSE) file for details.
-
-
-## Contributing
-
-If you'd like to contribute to the project, please follow these steps:
-
-1. Fork the repository.
-2. Create a new branch (`git checkout -b feature/your-feature`).
-3. Commit your changes (`git commit -m 'Add some feature'`).
-4. Push to the branch (`git push origin feature/your-feature`).
-5. Open a pull request.
-
-## Issues
-
-If you encounter any issues or have suggestions, please open an issue on the [Issues](https://github.com/walidbosso/C_OS_Windows_Automation/issues) page.
-
-Enjoy exploring the System Manipulation using C Programming project! 🚀
+This project is licensed under the **Apache-2.0 License**.  
+See the `LICENSE` file for details.
 
 <div align="center">
-  
+
 ----------------------
-> >  <br/> &copy; *by Walid BOUSSOU*   🇲🇦 😄 <br/>  
+<br/> &copy; *by Walid BOUSSOU* 🇲🇦 😄 <br/>
 ----------------------
 
-<details>
-
-<summary>👏 Thanks for the support </summary>
-
-## Stargazers
-
-
-<div align="center">
-
-[![Stargazers repo roster for @walidbosso/C_OS_Windows_Automation](http://reporoster.com/stars/dark/walidbosso/C_OS_Windows_Automation)](https://github.com/walidbosso/C_OS_Windows_Automation/stargazers)
-
-
-
 </div>
 
-## Forkers
-
-<div align="center" >
-
-[![Forkers repo roster for @walidbosso/C_OS_Windows_Automation](http://reporoster.com/forks/dark/walidbosso/C_OS_Windows_Automation)](https://github.com/walidbosso/C_OS_Windows_Automation/network/members)
-
-</div>
-
-## Contributors
-
-<a href = "https://github.com/walidbosso">
-  <img src = "https://contrib.rocks/image?repo=walidbosso/C_OS_Windows_Automation"/>
-</a>
-
-
-<br/></details><br/>
-
-<div align="center">
-
-
-![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/walidbosso/C_OS_Windows_Automation?style=social)
-
-</div>
-<div align="center">
-
-![GitHub License](https://img.shields.io/github/license/walidbosso/C_OS_Windows_Automation?style=social)
-
- <p align="center">
-<a href="https://www.buymeacoffee.com/walidbosso"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=☕&slug=walidbosso&button_colour=5F7FFF&font_colour=ffffff&font_family=Poppins&outline_colour=ffffff&coffee_colour=FFDF00" title="☕ This will motivate me to continue on creating more open source codes "/></a>
-</p>
-
-
-</div>
-
-<a href = "https://github.com/walidbosso">
-  <img src = "https://github.com/walidbosso/Python-GUI/blob/main/border.gif" width="100%"/>
-</a>
-
-<a href = "https://github.com/walidbosso">
-  <img src = "https://github.com/walidbosso/Python-GUI/blob/main/ciber-coding.gif" width="100%"/>
-</a>
-
-<a href = "https://github.com/walidbosso">
-  <img src = "https://github.com/walidbosso/Python-GUI/blob/main/border.gif" width="100%"/>
-</a>
+---
 
 𝚂𝚑𝚘𝚠 𝚜𝚘𝚖𝚎 💙 𝚋𝚢 𝚜𝚝𝚊𝚛𝚛𝚒𝚗𝚐 ⭐ 𝚝𝚑𝚎 𝚛𝚎𝚙𝚘𝚜𝚒𝚝𝚘𝚛𝚢!
 
-<br/>
-
-
-<p align="center"><a href="#"><img src="https://img.shields.io/badge/Back%20to%20top--lightgrey?style=social" alt="Back to top" height="20"/></a></p>
+<p align="center">
+<img src="https://img.shields.io/badge/Back%20to%20top--lightgrey?style=social" height="20"/>
+</p>
