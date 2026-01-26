@@ -71,7 +71,7 @@ See the `LICENSE` file for details.
 <div align="center">
 
 ----------------------
-<br/> &copy; *by Priyanshu Singh* 🇲🇦 😄 <br/>
+<br/> &copy; *by Priyanshu Singh*  😄 <br/>
 ----------------------
 
 </div>
